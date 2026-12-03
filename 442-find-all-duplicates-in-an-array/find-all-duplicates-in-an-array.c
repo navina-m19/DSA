@@ -1,6 +1,4 @@
-/**
- * Note: The returned array must be malloced, assume caller calls free().
- */
+
 int* findDuplicates(int* nums, int numsSize, int* returnSize) {
     int count=0;
     int*arr=malloc(numsSize*sizeof(int));
